@@ -3,3 +3,4 @@ Please add your name and email to the table below:
 Name |  Email
 ---- |  -----
 Paul Magwene | paul.magwene@duke.edu
+Peter Tonner | peter.tonner@duke.edu
