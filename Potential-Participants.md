@@ -10,3 +10,4 @@ Abigail LaBella | abigail.labella@duke.edu
 Ben Redelings | benjamin.redelings@duke.edu
 Jenny Zhang | jenny.zhang@duke.edu
 Yuantong Ding | yuantong.ding@duke.edu
+Jianling Zhong | jianling.zhong@duke.edu
