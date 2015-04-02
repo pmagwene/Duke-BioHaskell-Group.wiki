@@ -7,7 +7,12 @@ There's a variety of material available online and in-print. Here are some text'
 * Brent Yorgey, UPenn CIS 194: Introduction to Haskell. Course Notes, Spring 2013. http://www.seas.upenn.edu/~cis194/spring13/
 * Richard Bird, Thinking Functionally With Haskell, Cambridge University Press, 2014.
 
+## Related concepts
 
-## Other references of interests
+### Lambda Calculus
+
+* R. Rojas, A Tutorial Introduction to the Lambda Calculus, 1998. http://www.inf.fu-berlin.de/lehre/WS03/alpi/lambda.pdf
+
+### Category Theory
 
 * David Spivak, Category Theory for the Sciences. MIT Press, 2014. http://category-theory.mitpress.mit.edu/
