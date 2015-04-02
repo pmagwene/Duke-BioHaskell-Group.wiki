@@ -11,3 +11,4 @@ Ben Redelings | benjamin.redelings@duke.edu
 Jenny Zhang | jenny.zhang@duke.edu
 Yuantong Ding | yuantong.ding@duke.edu
 Jianling Zhong | jianling.zhong@duke.edu
+Zack Scholl | zns@duke.edu
