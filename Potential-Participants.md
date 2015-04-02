@@ -5,3 +5,4 @@ Name |  Email
 Paul Magwene | paul.magwene@duke.edu
 Peter Tonner | peter.tonner@duke.edu
 Keely Dulmage | keely.dulmage@duke.edu
+Selcan Aydın | selcan.aydin@duke.edu
