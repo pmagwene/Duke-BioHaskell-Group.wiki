@@ -1,0 +1,6 @@
+
+There's a variety of material available online and in-print. Here are some text's that we might use to get up to speed with Haskell:
+
+* Richard Bird, Thinking Functionally With Haskell, Cambridge University Press, 2014.
+* Miran Lipovaca, Learn You a Haskell for a Great Good, No Starch Press, 2011. http://learnyouahaskell.com/
+* Brent Yorgey, UPenn CIS 194: Introduction to Haskell. Course Notes, Spring 2013. http://www.seas.upenn.edu/~cis194/spring13/
