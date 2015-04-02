@@ -2,7 +2,7 @@ Welcome to the Duke-BioHaskell-Group wiki!
 
 If you're interested in participating in the reading group, please add your name to the "Interested Participants" page:
 
-* [Interested Participants]
+* [PotentialParticipants]
 
 Here's some additional info:
 
