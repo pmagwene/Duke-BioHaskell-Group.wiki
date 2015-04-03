@@ -18,3 +18,4 @@ Razvan Panea | razvan.panea@duke.edu
 YJ Yang | youngjik.yang@duke.edu
 Hunter Nisonoff | hunternisonoff@gmail.com
 Jake Gordon | jacob.gordon@duke.edu
+Aditya Mukund | aditya.mukund@duke.edu
