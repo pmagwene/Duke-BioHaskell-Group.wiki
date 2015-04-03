@@ -16,3 +16,4 @@ Marshall Thompson | marshallathompson@gmail.com
 Marc Ryser | ryser@math.duke.edu
 Razvan Panea | razvan.panea@duke.edu
 YJ Yang | youngjik.yang@duke.edu
+Hunter Nisonoff | hunternisonoff@gmail.com
