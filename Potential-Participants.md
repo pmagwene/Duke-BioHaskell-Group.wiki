@@ -14,3 +14,4 @@ Jianling Zhong | jianling.zhong@duke.edu
 Zack Scholl | zns@duke.edu
 Marshall Thompson | marshallathompson@gmail.com
 Marc Ryser | ryser@math.duke.edu
+Razvan Panea | razvan.panea@duke.edu
