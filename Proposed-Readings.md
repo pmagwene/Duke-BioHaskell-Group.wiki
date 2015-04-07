@@ -15,4 +15,5 @@ There's a variety of material available online and in-print. Here are some text'
 
 ### Category Theory
 
-* David Spivak, Category Theory for the Sciences. MIT Press, 2014. http://category-theory.mitpress.mit.edu/
+* David Spivak, Category Theory for the Sciences. MIT Press, 2014. http://category-theory.mitpress.mit.edu/. 
+  - You can get the PDF version of this book, via the (Duke libraries)[http://search.library.duke.edu/search?id=DUKE006316951]
