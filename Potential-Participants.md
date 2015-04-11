@@ -21,3 +21,4 @@ Jake Gordon | jacob.gordon@duke.edu
 Aditya Mukund | aditya.mukund@duke.edu
 Cullen Roth | cjr41@duke.edu
 Sena Bae | sb168@duke.edu
+Colbert Sesanker |colbert.sesanker@duke.edu
