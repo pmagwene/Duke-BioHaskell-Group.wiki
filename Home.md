@@ -6,6 +6,6 @@ If you're interested in participating in the reading group, please add your name
 
 Here's some additional info:
 
-* [[Proposed Readings]]
+* [[Resources for Learning Haskell]]
 * [[Assumed Background]]
 
