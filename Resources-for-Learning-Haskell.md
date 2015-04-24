@@ -3,6 +3,8 @@
 
 There's a variety of material available online and in-print. Here are some texts that we might use to get up to speed with Haskell:
 
+* [Try Haskell](http://tryhaskell.org)
+
 * Miran Lipovaca, Learn You a Haskell for a Great Good, No Starch Press, 2011. http://learnyouahaskell.com/
   - An e-version of this book is available via the Duke libraries: http://search.library.duke.edu/search?id=DUKE006381239
 
@@ -12,7 +14,7 @@ There's a variety of material available online and in-print. Here are some texts
 * Richard Bird, Thinking Functionally With Haskell, Cambridge University Press, 2014.
   - An e-version of this book is available via the Duke libraries: http://dx.doi.org.proxy.lib.duke.edu/10.1017/CBO9781316092415
 
-* [Try Haskell](http://tryhaskell.org)
+
 
 ## Related concepts
 
