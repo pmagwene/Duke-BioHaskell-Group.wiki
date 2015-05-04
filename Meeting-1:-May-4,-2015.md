@@ -7,7 +7,6 @@ Agenda
 * Pick 1st set of readings / exercises to kick off our effort
 * Time for troubleshooting Haskell installations (see below)
 
-
 Suggested To-Dos Before 1st Meeting
 ====================================
 
@@ -17,3 +16,9 @@ Suggested To-Dos Before 1st Meeting
 
 * Download “Learn You a Haskell for Great Good” from the Duke Library and read / work through the Introduction and Chapter 01 to start learning how to use the Haskell interactive REPL (ghci) and to pickup basic Haskell syntax
 	- Learn You a Haskell... : http://search.library.duke.edu/search?id=DUKE006381239
+
+Related readings
+=================
+
+* Backus, John. 1978. “Can Programming Be Liberated from the Von Neumann Style?: A Functional Style and Its Algebra of Programs.” Commun. ACM 21 (8): 613–41. doi:10.1145/359576.359579.
+
