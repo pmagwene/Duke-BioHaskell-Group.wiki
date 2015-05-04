@@ -1,0 +1,19 @@
+Agenda
+======
+* Introductions
+* Discuss goals and motivations for forming the group
+* Highlight useful resources for beginning your Haskell journey
+* Decide on frequency of future meetings
+* Pick 1st set of readings / exercises to kick off our effort
+* Time for troubleshooting Haskell installations (see below)
+
+
+Suggested To-Dos Before 1st Meeting
+====================================
+
+* Get a flavor for Haskell by working through the online tutorial at http://tryhaskell.org/
+
+* Install the Haskell Platform on your laptop -- https://www.haskell.org/platform/
+
+* Download “Learn You a Haskell for Great Good” from the Duke Library and read / work through the Introduction and Chapter 01 to start learning how to use the Haskell interactive REPL (ghci) and to pickup basic Haskell syntax
+	- Learn You a Haskell... : http://search.library.duke.edu/search?id=DUKE006381239
