@@ -20,6 +20,8 @@ There's a variety of material available online and in-print. Here are some texts
 
 * Stephen Diehl. [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
 
+* [Haskell 2010 Language Report](https://www.haskell.org/onlinereport/haskell2010/)
+
 ## Specific concepts
 ### Monads
 * [You could have invented monads](http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html)
