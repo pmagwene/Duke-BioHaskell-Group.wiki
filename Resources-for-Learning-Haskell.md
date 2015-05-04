@@ -18,6 +18,8 @@ There's a variety of material available online and in-print. Here are some texts
 * Brent Yorgey, UPenn CIS 194: Introduction to Haskell. Course Notes, Spring 2013.
   - http://www.seas.upenn.edu/~cis194/spring13/
 
+* Stephen Diehl. [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
+
 ## Related concepts
 
 ### Lambda Calculus
