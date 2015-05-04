@@ -27,10 +27,12 @@ Proposed readings and exercises for next meeting
 Related readings
 =================
 
+* Mary Rose Cook, [A Practical Introduction to Functional Programming](http://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming)
+  - discusses key concepts in functional programming, implementing them in a traditional imperative language (Python) so as to contrast the imperative and functional approaches
+
 * Hughes, J. 1989. “Why Functional Programming Matters.” The Computer Journal 32 (2): 98–107. doi:10.1093/comjnl/32.2.98. 
   - Read it after you've picked up Haskell syntax and written a few Haskell programs
 
 * Backus, John. 1978. “Can Programming Be Liberated from the Von Neumann Style?: A Functional Style and Its Algebra of Programs.” Commun. ACM 21 (8): 613–41. doi:10.1145/359576.359579.
   - Sections 1 - 10 of this paper are sufficient to understand the core of Backus's argument. The remaining sections develop the notion of of "FP Systems" which form the basis of a language Backus developing called "FP".  As with the Hughes paper, this is probably best read after you done a bit of functional programming.
-
 
