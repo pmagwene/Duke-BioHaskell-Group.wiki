@@ -23,6 +23,7 @@ There's a variety of material available online and in-print. Here are some texts
 ## Specific concepts
 ### Monads
 * [You could have invented monads](http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html)
+
 ### Lazy evaluation and sharing
 * https://hackhands.com/lazy-evaluation-works-haskell/
 
