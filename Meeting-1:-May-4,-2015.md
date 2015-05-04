@@ -17,6 +17,13 @@ Suggested To-Dos Before 1st Meeting
 * Download “Learn You a Haskell for Great Good” from the Duke Library and read / work through the Introduction and Chapter 01 to start learning how to use the Haskell interactive REPL (ghci) and to pickup basic Haskell syntax
 	- Learn You a Haskell... : http://search.library.duke.edu/search?id=DUKE006381239
 
+
+Proposed readings and exercises for next meeting
+=================================================
+* LYAH Chaps 2-4 (no formal exercises, but do the examples as you read along)
+* Bird, Thinking functionally, Chaps 1-2 (reading + exercises at end of chapter)
+
+
 Related readings
 =================
 
