@@ -26,7 +26,7 @@ There's a variety of material available online and in-print. Here are some texts
 ### Monads
 * [You could have invented monads](http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html)
 
-### Lazy evaluation and sharing
+### Lazy evaluation and graph reduction
 * [How lazy evaluation works in Haskell](https://hackhands.com/lazy-evaluation-works-haskell/)
 
 ## Related concepts
