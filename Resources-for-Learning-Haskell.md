@@ -14,7 +14,8 @@ There's a variety of material available online and in-print. Here are some texts
 * Richard Bird, Thinking Functionally With Haskell, Cambridge University Press, 2014.
   - An e-version of this book is available via the Duke libraries: http://dx.doi.org.proxy.lib.duke.edu/10.1017/CBO9781316092415
 
-
+* [C9 Lectures: Erik Meijer - Functional Programming Fundamentals, chaps 1-13](http://channel9.msdn.com/Series/C9-Lectures-Erik-Meijer-Functional-Programming-Fundamentals)
+  - This is a very nice set of video lectures that cover key aspects of Haskell. I recommend viewing them at 1.5x speed!
 
 ## Related concepts
 
