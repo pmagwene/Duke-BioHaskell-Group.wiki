@@ -14,6 +14,8 @@ There's a variety of material available online and in-print. Here are some texts
 * [C9 Lectures: Erik Meijer - Functional Programming Fundamentals, chaps 1-13](http://channel9.msdn.com/Series/C9-Lectures-Erik-Meijer-Functional-Programming-Fundamentals)
   - This is a very nice set of video lectures that cover key aspects of Haskell. I recommend viewing them at 1.5x speed!
 
+* [4Clojure Problems] (http://www.4clojure.com/)
+  - These are some interesting thought problems that happen to be in Clojure, but might be interesting to implement in Haskell.
 
 * Brent Yorgey, UPenn CIS 194: Introduction to Haskell. Course Notes, Spring 2013.
   - http://www.seas.upenn.edu/~cis194/spring13/
