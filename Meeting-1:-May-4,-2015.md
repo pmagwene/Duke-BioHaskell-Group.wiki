@@ -22,3 +22,6 @@ Related readings
 
 * Backus, John. 1978. “Can Programming Be Liberated from the Von Neumann Style?: A Functional Style and Its Algebra of Programs.” Commun. ACM 21 (8): 613–41. doi:10.1145/359576.359579.
 
+* Hughes, J. 1989. “Why Functional Programming Matters.” The Computer Journal 32 (2): 98–107. doi:10.1093/comjnl/32.2.98. 
+  - a slightly different version: https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf
+
