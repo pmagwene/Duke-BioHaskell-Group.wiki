@@ -17,7 +17,6 @@ Marc Ryser | ryser@math.duke.edu
 Razvan Panea | razvan.panea@duke.edu
 YJ Yang | youngjik.yang@duke.edu
 Hunter Nisonoff | hunternisonoff@gmail.com
-Jake Gordon | jacob.gordon@duke.edu
 Aditya Mukund | aditya.mukund@duke.edu
 Cullen Roth | cjr41@duke.edu
 Sena Bae | sb168@duke.edu
