@@ -16,9 +16,6 @@ There's a variety of material available online and in-print. Here are some texts
 
 * A curated list of suggested resources to [learn haskell](https://github.com/bitemyapp/learnhaskell)
 
-* [4Clojure Problems] (http://www.4clojure.com/)
-  - These are some interesting thought problems that happen to be in Clojure, but might be interesting to implement in Haskell.
-
 * Brent Yorgey, UPenn CIS 194: Introduction to Haskell. Course Notes, Spring 2013.
   - http://www.seas.upenn.edu/~cis194/spring13/
 
@@ -26,7 +23,15 @@ There's a variety of material available online and in-print. Here are some texts
 
 * [Haskell 2010 Language Report](https://www.haskell.org/onlinereport/haskell2010/)
 
+## Exercises and practice
+
+* [H-99: 99 Haskell Problems](https://wiki.haskell.org/H-99:_Ninety-Nine_Haskell_Problems)
+
+* [4Clojure Problems] (http://www.4clojure.com/)
+  - These are some interesting thought problems that happen to be in Clojure, but might be interesting to implement in Haskell. You'll have to be comfortable reading Lisp style s-expressions and prefix notation to understand some of the questions.
+
 ## Specific concepts
+
 ### Monads
 * [You could have invented monads](http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html)
 
